@@ -1,34 +1,18 @@
-import {
-  FaBoxOpen,
-  FaTruckMoving,
-  FaUsers,
-  FaMapMarkedAlt,
-  FaShoppingBasket,
-  FaCookieBite,
-  FaGlassWhiskey,
-  FaPumpSoap,
-  FaBroom,
-  FaCapsules,
-  FaPaw,
-  FaLaptop,
-} from "react-icons/fa";
-import data from "../../../data/data.json"
+import { Link } from "react-router-dom";
+import data from "../../../data/products.json";
 
 export default function Categories() {
-  const icons = {
-    FaBoxOpen,
-    FaTruckMoving,
-    FaUsers,
-    FaMapMarkedAlt,
-    FaShoppingBasket,
-    FaCookieBite,
-    FaGlassWhiskey,
-    FaPumpSoap,
-    FaBroom,
-    FaCapsules,
-    FaPaw,
-    FaLaptop,
-  };
+  const uniqueCategories = data.reduce((acc, current) => {
+    const x = acc.find((item) => item.category === current.category);
+    if (!x) {
+      return acc.concat([current]);
+    } else {
+      return acc;
+    }
+  }, []);
+
+  const isScrollable = uniqueCategories.length > 4;
+
   return (
     <section className="py-10 bg-white">
       <div className="max-w-7xl mx-auto px-6">
@@ -48,34 +32,35 @@ export default function Categories() {
           </p>
         </div>
 
-        {/* Categories Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-          {data.categories.map((category, index) => {
-            const Icon = icons[category.icon];
+        {/* Categories Horizontal Scroll Wrapper */}
+        <div className="w-full overflow-x-auto pb-6 scrollbar-thin scrollbar-thumb-blue-600 scrollbar-track-slate-100 scroll-smooth">
+          <div
+            className={`flex gap-8 ${
+              isScrollable ? "justify-start" : "lg:justify-center"
+            }`}
+          >
+            {uniqueCategories.map((category, index) => {
+              return (
+                <div
+                  key={index}
+                  className="group bg-slate-100 hover:bg-blue-900 rounded-2xl p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl cursor-pointer w-[280px] sm:w-[320px] lg:w-[calc(25%-1.5rem)] shrink-0"
+                >
+                  <h3 className="mt-6 text-2xl font-bold text-slate-800 group-hover:text-white">
+                    {category.category}
+                  </h3>
 
-            return (
-              <div
-                key={index}
-                className="group bg-slate-100 hover:bg-blue-500 rounded-2xl p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl cursor-pointer"
-              >
-                <div className="w-20 h-20 mx-auto rounded-full bg-blue-100 group-hover:bg-white flex items-center justify-center transition">
-                  {Icon && <Icon className="text-4xl text-blue-600" />}
+                  <p className="mt-2 text-slate-500 group-hover:text-blue-100">
+                    {category.subCategory}
+                  </p>
+                  <button className="mt-6 bg-blue-600 group-hover:bg-white group-hover:text-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition">
+                    <Link to={`products/category/${category.category.toLowerCase()}`}>
+                      View Products
+                    </Link>
+                  </button>
                 </div>
-
-                <h3 className="mt-6 text-2xl font-bold text-slate-800 group-hover:text-white">
-                  {category.name}
-                </h3>
-
-                <p className="mt-2 text-slate-500 group-hover:text-blue-100">
-                  {category.products}
-                </p>
-
-                <button className="mt-6 bg-blue-600 group-hover:bg-white group-hover:text-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition">
-                  View Products
-                </button>
-              </div>
-            );
-          })}
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

@@ -15,7 +15,6 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Connect your submission endpoint logic here
     setIsSubmitted(true);
     setTimeout(() => setIsSubmitted(false), 5000);
   };

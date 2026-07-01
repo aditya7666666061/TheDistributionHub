@@ -2,21 +2,26 @@ import { useState } from "react";
 import { IoCartOutline } from "react-icons/io5";
 import { IoMdHeart } from "react-icons/io";
 import { Link } from "react-router-dom";
+import { useApp } from "../context/AppContext";
 import products from "../data/products.json";
 
 export default function Navbar() {
+  const { wishlist, cart } = useApp();
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+
   const uniqueCategories = [
     ...new Set(
       Array.isArray(products)
         ? products.map((product) => product.category)
-        : [products.category],
+        : [products?.category],
     ),
   ].filter(Boolean);
 
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const totalCartItems = cart.reduce((total, item) => total + (item.quantity || 0), 0);
+  const totalWishlistItems = wishlist.length;
 
   return (
-    <header className="bg-white shadow-sm sticky top-0">
+    <header className="bg-white shadow-sm relative z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-10 h-20">
         {/* Logo */}
         <div>
@@ -52,8 +57,8 @@ export default function Navbar() {
                   {uniqueCategories.map((categoryString, index) => (
                     <Link
                       key={index}
-                      to={`/products/${categoryString.toLowerCase()}`}
-                      onClick={() => setIsDropdownOpen(false)} // Closes dropdown cleanly on click
+                      to={`/products/category/${categoryString.toLowerCase()}`}
+                      onClick={() => setIsDropdownOpen(false)}
                       className="block px-4 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-blue-600 transition"
                     >
                       {categoryString}
@@ -71,12 +76,32 @@ export default function Navbar() {
               Contact
             </Link>
 
-            <Link to="/wishlist" className="cursor-pointer hover:text-red-500 transition text-2xl flex items-center">
+            {/* Wishlist Link with Dynamic Badge */}
+            <Link 
+              to="/wishlist" 
+              className="cursor-pointer text-red-500 transition text-2xl flex items-center relative p-1"
+              title="View Wishlist"
+            >
               <IoMdHeart />
+              {totalWishlistItems > 0 && (
+                <span className="absolute -top-1 -right-1 bg-red-500 text-white font-bold text-xs w-5 h-5 flex items-center justify-center rounded-full shadow-sm animate-fade-in">
+                  {totalWishlistItems}
+                </span>
+              )}
             </Link>
 
-            <Link to="/cart" className="cursor-pointer hover:text-blue-600 transition text-2xl flex items-center">
+            {/* Cart Link with Dynamic Badge */}
+            <Link 
+              to="/cart" 
+              className="cursor-pointer text-blue-600 transition text-2xl flex items-center relative p-1"
+              title="View Cart"
+            >
               <IoCartOutline />
+              {totalCartItems > 0 && (
+                <span className="absolute -top-1 -right-1 bg-blue-600 text-white font-bold text-xs w-5 h-5 flex items-center justify-center rounded-full shadow-sm animate-fade-in">
+                  {totalCartItems}
+                </span>
+              )}
             </Link>
           </ul>
         </nav>
