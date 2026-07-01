@@ -1,0 +1,352 @@
+{
+  "categories": [
+    {
+      "icon": "FaShoppingBasket",
+      "name": "Groceries",
+      "products": "250+ Products"
+    },
+    {
+      "icon": "FaCookieBite",
+      "name": "Snacks",
+      "products": "120+ Products"
+    },
+    {
+      "icon": "FaGlassWhiskey",
+      "name": "Beverages",
+      "products": "90+ Products"
+    },
+    {
+      "icon": "FaPumpSoap",
+      "name": "Personal Care",
+      "products": "180+ Products"
+    }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Basmati Rice",
+      "brand": "Royal",
+      "category": "Groceries",
+      "price": 950,
+      "discountPrice": 850,
+      "stock": 250,
+      "minimumOrder": 10,
+      "rating": 4.8,
+      "reviews": 152,
+      "description": "Long grain premium basmati rice.",
+      "images": [
+        "/products/rice1.webp",
+        "/products/rice2.webp",
+        "/products/rice3.webp",
+        "/products/rice4.webp"
+      ],
+      "seller": "ABC Foods",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Fortune Sunflower Oil 5L",
+      "brand": "Fortune",
+      "category": "Cooking Oil",
+      "price": 920,
+      "discountPrice": 845,
+      "stock": 180,
+      "minimumOrder": 6,
+      "rating": 4.7,
+      "reviews": 214,
+      "description": "Premium refined sunflower cooking oil.",
+      "images": [
+        "/products/oil1.webp",
+        "/products/oil2.webp",
+        "/products/oil3.webp",
+        "/products/oil4.webp"
+      ],
+      "seller": "Shree Traders",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Parle-G Biscuits Carton",
+      "brand": "Parle",
+      "category": "Snacks",
+      "price": 520,
+      "discountPrice": 480,
+      "stock": 450,
+      "minimumOrder": 12,
+      "rating": 4.9,
+      "reviews": 387,
+      "description": "Wholesale carton of Parle-G biscuits.",
+      "images": [
+        "/products/parleg1.webp",
+        "/products/parleg2.webp",
+        "/products/parleg3.webp",
+        "/products/parleg4.webp"
+      ],
+      "seller": "National Distributors",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Colgate Strong Teeth Toothpaste",
+      "brand": "Colgate",
+      "category": "Personal Care",
+      "price": 135,
+      "discountPrice": 119,
+      "stock": 600,
+      "minimumOrder": 24,
+      "rating": 4.8,
+      "reviews": 296,
+      "description": "Daily protection toothpaste with calcium boost formula.",
+      "images": [
+        "/products/colgate1.webp",
+        "/products/colgate2.webp",
+        "/products/colgate3.webp",
+        "/products/colgate4.webp"
+      ],
+      "seller": "HealthCare Supplies",
+      "featured": true
+    }
+  ],
+
+  "brands": [
+    {
+      "name": "Nestlé",
+      "logo": "/HomePage/brands/nestle.webp"
+    },
+    {
+      "name": "Amul",
+      "logo": "/HomePage/brands/amul.webp"
+    },
+    {
+      "name": "Britannia",
+      "logo": "/HomePage/brands/britannia.webp"
+    },
+    {
+      "name": "Parle",
+      "logo": "/HomePage/brands/parle.webp"
+    },
+    {
+      "name": "ITC",
+      "logo": "/HomePage/brands/itc.webp"
+    },
+    {
+      "name": "Dabur",
+      "logo": "/HomePage/brands/dabur.webp"
+    },
+    {
+      "name": "Patanjali",
+      "logo": "/HomePage/brands/patanjali.webp"
+    },
+    {
+      "name": "Tata Consumer",
+      "logo": "/HomePage/brands/tata.webp"
+    }
+  ],
+
+  "banners": [
+    {
+      "id": 1,
+      "image": "/banners/banner1.webp",
+      "title": "Summer Sale",
+      "link": "/products"
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "name": "Aditya Roy",
+      "email": "aditya@example.com",
+      "phone": "9876543210",
+      "role": "customer",
+      "wishlist": [1],
+      "cart": [
+        {
+          "productId": 1,
+          "quantity": 20
+        }
+      ]
+    }
+  ],
+
+  "orders": [
+    {
+      "id": "ORD1001",
+      "userId": 1,
+      "status": "Processing",
+      "paymentMethod": "UPI",
+      "total": 17000,
+      "date": "2026-06-29",
+      "products": [
+        {
+          "productId": 1,
+          "quantity": 20
+        }
+      ]
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "company": "Sharma Super Mart",
+      "location": "Mumbai",
+      "rating": 5,
+      "image": "/HomePage/testimonials/user1.webp",
+      "review": "The Distribution Hub has completely transformed our purchasing process. Great pricing, genuine products, and always on-time delivery."
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "company": "Patel Wholesale",
+      "location": "Ahmedabad",
+      "rating": 5,
+      "image": "/HomePage/testimonials/user2.webp",
+      "review": "Excellent supplier network and outstanding customer support. Ordering wholesale products has never been this easy."
+    },
+    {
+      "id": 3,
+      "name": "Amit Verma",
+      "company": "Verma Traders",
+      "location": "Delhi",
+      "rating": 5,
+      "image": "/HomePage/testimonials/user3.webp",
+      "review": "Competitive prices, reliable logistics, and a huge product selection. Highly recommended for every retailer."
+    }
+  ],
+
+  "faqs": [
+    {
+      "question": "What is the minimum order quantity (MOQ)?",
+      "answer": "The minimum order quantity depends on the product. Each product page clearly displays its MOQ."
+    },
+    {
+      "question": "Do you deliver across India?",
+      "answer": "Yes, we deliver wholesale orders to retailers and businesses across India through our trusted logistics partners."
+    },
+    {
+      "question": "How can I become a supplier?",
+      "answer": "Simply visit our Contact page and submit your supplier application. Our team will review your details and get in touch."
+    },
+    {
+      "question": "Are all products genuine?",
+      "answer": "Yes. We work only with verified suppliers and authorized distributors to ensure authentic products."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept UPI, bank transfers, net banking, debit cards, credit cards, and other secure payment methods."
+    },
+    {
+      "question": "Can I track my order?",
+      "answer": "Yes. Once your order is dispatched, you'll receive tracking details so you can monitor the shipment."
+    }
+  ],
+
+  "stats": [
+    {
+      "icon": "FaBoxOpen",
+      "number": 500,
+      "suffix": "+",
+      "title": "Products",
+      "description": "Quality wholesale products."
+    },
+    {
+      "icon": "FaTruckMoving",
+      "number": 100,
+      "suffix": "+",
+      "title": "Trusted Suppliers",
+      "description": "Verified suppliers delivering reliable products."
+    },
+    {
+      "icon": "FaUsers",
+      "number": 1000,
+      "suffix": "+",
+      "title": "Happy Customers",
+      "description": "Retailers and businesses trust our platform."
+    },
+    {
+      "icon": "FaMapMarkedAlt",
+      "number": 200,
+      "suffix": "+",
+      "title": "Cities Served",
+      "description": "Fast and reliable delivery across India."
+    }
+  ],
+
+  "features": [
+    {
+      "icon": "FaShieldAlt",
+      "title": "Verified Suppliers",
+      "description": "Partner only with trusted and verified wholesale suppliers across India."
+    },
+    {
+      "icon": "FaTags",
+      "title": "Best Wholesale Prices",
+      "description": "Enjoy competitive bulk pricing with maximum profit margins for your business."
+    },
+    {
+      "icon": "FaTruck",
+      "title": "Fast Delivery",
+      "description": "Reliable logistics network ensuring timely delivery to your doorstep."
+    },
+    {
+      "icon": "FaHandshake",
+      "title": "Trusted Partnerships",
+      "description": "Building long-term relationships with retailers, distributors, and manufacturers."
+    },
+    {
+      "icon": "FaHeadset",
+      "title": "Dedicated Support",
+      "description": "Our support team is always available to help with orders and inquiries."
+    },
+    {
+      "icon": "FaBoxOpen",
+      "title": "Wide Product Range",
+      "description": "Thousands of wholesale products across groceries, FMCG, electronics, home essentials, personal care, and more."
+    }
+  ],
+
+  "howItWorks": [
+    {
+      "icon": "FaSearch",
+      "title": "Browse Products",
+      "description": "Explore thousands of wholesale products across multiple categories from verified suppliers."
+    },
+    {
+      "icon": "FaShoppingCart",
+      "title": "Place Bulk Order",
+      "description": "Select the products you need, choose quantities, and submit your wholesale order."
+    },
+    {
+      "icon": "FaClipboardCheck",
+      "title": "Order Confirmation",
+      "description": "Our team verifies your order, confirms pricing, and prepares it for dispatch."
+    },
+    {
+      "icon": "FaTruck",
+      "title": "Fast Delivery",
+      "description": "Receive your products safely and on time through our reliable logistics network."
+    }
+  ],
+
+  "paymentMethods": [
+    "UPI",
+    "Credit Card",
+    "Debit Card",
+    "Net Banking",
+    "Cash on Delivery"
+  ],
+
+  "shipping": {
+    "freeShippingAbove": 5000,
+    "deliveryTime": "3-7 Business Days"
+  },
+
+  "footer": {
+    "quickLinks": ["Home", "About", "Products", "Contact"],
+    "companyLinks": ["Privacy Policy", "Terms & Conditions", "FAQ"],
+    "copyright": "© 2026 The Distribution Hub. All Rights Reserved."
+  }
+}

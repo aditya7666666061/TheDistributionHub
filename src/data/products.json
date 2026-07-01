@@ -1,0 +1,2185 @@
+[
+  {
+    "id": "prod_001",
+    "sku": "NES-001",
+    "name": "Nescaf\u00e9 Classic Coffee 200g",
+    "slug": "nescaf\u00e9-classic-coffee-200g",
+    "brand": "Nestl\u00e9",
+    "category": "Food & Beverages",
+    "subCategory": "Coffee",
+    "description": {
+      "short": "Premium Nescaf\u00e9 Classic Coffee 200g.",
+      "long": "Nescaf\u00e9 Classic Coffee 200g is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 120,
+      "sellingPrice": 113,
+      "wholesalePrice": 107,
+      "distributorPrice": 101,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 520,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 115
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_001/1.webp",
+      "/images/products/prod_001/2.webp",
+      "/images/products/prod_001/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_001/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_002",
+    "sku": "NES-002",
+    "name": "Maggi 2-Minute Noodles 560g",
+    "slug": "maggi-2-minute-noodles-560g",
+    "brand": "Nestl\u00e9",
+    "category": "Food & Beverages",
+    "subCategory": "Instant Food",
+    "description": {
+      "short": "Premium Maggi 2-Minute Noodles 560g.",
+      "long": "Maggi 2-Minute Noodles 560g is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 140,
+      "sellingPrice": 131,
+      "wholesalePrice": 124,
+      "distributorPrice": 117,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 540,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 130
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_002/1.webp",
+      "/images/products/prod_002/2.webp",
+      "/images/products/prod_002/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_002/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_003",
+    "sku": "COC-003",
+    "name": "Coca-Cola 750ml",
+    "slug": "coca-cola-750ml",
+    "brand": "Coca-Cola",
+    "category": "Food & Beverages",
+    "subCategory": "Soft Drinks",
+    "description": {
+      "short": "Premium Coca-Cola 750ml.",
+      "long": "Coca-Cola 750ml is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 160,
+      "sellingPrice": 149,
+      "wholesalePrice": 141,
+      "distributorPrice": 133,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 560,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 145
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_003/1.webp",
+      "/images/products/prod_003/2.webp",
+      "/images/products/prod_003/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_003/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_004",
+    "sku": "PEP-004",
+    "name": "Pepsi 750ml",
+    "slug": "pepsi-750ml",
+    "brand": "Pepsi",
+    "category": "Food & Beverages",
+    "subCategory": "Soft Drinks",
+    "description": {
+      "short": "Premium Pepsi 750ml.",
+      "long": "Pepsi 750ml is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 180,
+      "sellingPrice": 167,
+      "wholesalePrice": 158,
+      "distributorPrice": 149,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 580,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 160
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_004/1.webp",
+      "/images/products/prod_004/2.webp",
+      "/images/products/prod_004/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_004/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_005",
+    "sku": "AMU-005",
+    "name": "Amul Butter 500g",
+    "slug": "amul-butter-500g",
+    "brand": "Amul",
+    "category": "Food & Beverages",
+    "subCategory": "Dairy",
+    "description": {
+      "short": "Premium Amul Butter 500g.",
+      "long": "Amul Butter 500g is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 200,
+      "sellingPrice": 185,
+      "wholesalePrice": 175,
+      "distributorPrice": 165,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 600,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 175
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_005/1.webp",
+      "/images/products/prod_005/2.webp",
+      "/images/products/prod_005/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_005/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_006",
+    "sku": "BRI-006",
+    "name": "Good Day Biscuits 1kg",
+    "slug": "good-day-biscuits-1kg",
+    "brand": "Britannia",
+    "category": "Food & Beverages",
+    "subCategory": "Biscuits",
+    "description": {
+      "short": "Premium Good Day Biscuits 1kg.",
+      "long": "Good Day Biscuits 1kg is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 220,
+      "sellingPrice": 203,
+      "wholesalePrice": 192,
+      "distributorPrice": 181,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 620,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 190
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_006/1.webp",
+      "/images/products/prod_006/2.webp",
+      "/images/products/prod_006/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_006/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_007",
+    "sku": "PAR-007",
+    "name": "Parle-G Family Pack",
+    "slug": "parle-g-family-pack",
+    "brand": "Parle",
+    "category": "Food & Beverages",
+    "subCategory": "Biscuits",
+    "description": {
+      "short": "Premium Parle-G Family Pack.",
+      "long": "Parle-G Family Pack is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 240,
+      "sellingPrice": 221,
+      "wholesalePrice": 209,
+      "distributorPrice": 197,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 640,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 205
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_007/1.webp",
+      "/images/products/prod_007/2.webp",
+      "/images/products/prod_007/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_007/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_008",
+    "sku": "ITC-008",
+    "name": "Aashirvaad Atta 10kg",
+    "slug": "aashirvaad-atta-10kg",
+    "brand": "ITC",
+    "category": "Food & Beverages",
+    "subCategory": "Flour",
+    "description": {
+      "short": "Premium Aashirvaad Atta 10kg.",
+      "long": "Aashirvaad Atta 10kg is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 260,
+      "sellingPrice": 239,
+      "wholesalePrice": 226,
+      "distributorPrice": 213,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 660,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 220
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_008/1.webp",
+      "/images/products/prod_008/2.webp",
+      "/images/products/prod_008/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_008/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_009",
+    "sku": "TAT-009",
+    "name": "Tata Salt 1kg",
+    "slug": "tata-salt-1kg",
+    "brand": "Tata",
+    "category": "Food & Beverages",
+    "subCategory": "Salt",
+    "description": {
+      "short": "Premium Tata Salt 1kg.",
+      "long": "Tata Salt 1kg is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 280,
+      "sellingPrice": 257,
+      "wholesalePrice": 243,
+      "distributorPrice": 229,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 680,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 235
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_009/1.webp",
+      "/images/products/prod_009/2.webp",
+      "/images/products/prod_009/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_009/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_010",
+    "sku": "FOR-010",
+    "name": "Sunflower Oil 5L",
+    "slug": "sunflower-oil-5l",
+    "brand": "Fortune",
+    "category": "Food & Beverages",
+    "subCategory": "Cooking Oil",
+    "description": {
+      "short": "Premium Sunflower Oil 5L.",
+      "long": "Sunflower Oil 5L is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 300,
+      "sellingPrice": 275,
+      "wholesalePrice": 260,
+      "distributorPrice": 245,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 700,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 250
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_010/1.webp",
+      "/images/products/prod_010/2.webp",
+      "/images/products/prod_010/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_010/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_011",
+    "sku": "KEL-011",
+    "name": "Corn Flakes 875g",
+    "slug": "corn-flakes-875g",
+    "brand": "Kellogg's",
+    "category": "Food & Beverages",
+    "subCategory": "Breakfast",
+    "description": {
+      "short": "Premium Corn Flakes 875g.",
+      "long": "Corn Flakes 875g is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 320,
+      "sellingPrice": 293,
+      "wholesalePrice": 277,
+      "distributorPrice": 261,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 720,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 265
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_011/1.webp",
+      "/images/products/prod_011/2.webp",
+      "/images/products/prod_011/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_011/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_012",
+    "sku": "DAB-012",
+    "name": "Real Mixed Fruit Juice 1L",
+    "slug": "real-mixed-fruit-juice-1l",
+    "brand": "Dabur",
+    "category": "Food & Beverages",
+    "subCategory": "Juices",
+    "description": {
+      "short": "Premium Real Mixed Fruit Juice 1L.",
+      "long": "Real Mixed Fruit Juice 1L is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 340,
+      "sellingPrice": 311,
+      "wholesalePrice": 294,
+      "distributorPrice": 277,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 740,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 280
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_012/1.webp",
+      "/images/products/prod_012/2.webp",
+      "/images/products/prod_012/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_012/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_013",
+    "sku": "TRO-013",
+    "name": "Orange Juice 1L",
+    "slug": "orange-juice-1l",
+    "brand": "Tropicana",
+    "category": "Food & Beverages",
+    "subCategory": "Juices",
+    "description": {
+      "short": "Premium Orange Juice 1L.",
+      "long": "Orange Juice 1L is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 360,
+      "sellingPrice": 329,
+      "wholesalePrice": 311,
+      "distributorPrice": 293,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 760,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 295
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_013/1.webp",
+      "/images/products/prod_013/2.webp",
+      "/images/products/prod_013/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_013/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_014",
+    "sku": "RED-014",
+    "name": "Energy Drink 250ml",
+    "slug": "energy-drink-250ml",
+    "brand": "Red Bull",
+    "category": "Food & Beverages",
+    "subCategory": "Energy Drinks",
+    "description": {
+      "short": "Premium Energy Drink 250ml.",
+      "long": "Energy Drink 250ml is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 380,
+      "sellingPrice": 347,
+      "wholesalePrice": 328,
+      "distributorPrice": 309,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 780,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 310
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_014/1.webp",
+      "/images/products/prod_014/2.webp",
+      "/images/products/prod_014/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_014/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_015",
+    "sku": "PAP-015",
+    "name": "Aam Panna 600ml",
+    "slug": "aam-panna-600ml",
+    "brand": "Paper Boat",
+    "category": "Food & Beverages",
+    "subCategory": "Beverages",
+    "description": {
+      "short": "Premium Aam Panna 600ml.",
+      "long": "Aam Panna 600ml is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 400,
+      "sellingPrice": 365,
+      "wholesalePrice": 345,
+      "distributorPrice": 325,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 800,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 325
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_015/1.webp",
+      "/images/products/prod_015/2.webp",
+      "/images/products/prod_015/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_015/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_016",
+    "sku": "CAD-016",
+    "name": "Dairy Milk Silk",
+    "slug": "dairy-milk-silk",
+    "brand": "Cadbury",
+    "category": "Food & Beverages",
+    "subCategory": "Chocolate",
+    "description": {
+      "short": "Premium Dairy Milk Silk.",
+      "long": "Dairy Milk Silk is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 420,
+      "sellingPrice": 383,
+      "wholesalePrice": 362,
+      "distributorPrice": 341,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 820,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 340
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_016/1.webp",
+      "/images/products/prod_016/2.webp",
+      "/images/products/prod_016/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_016/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_017",
+    "sku": "HAL-017",
+    "name": "Bhujia 1kg",
+    "slug": "bhujia-1kg",
+    "brand": "Haldiram's",
+    "category": "Food & Beverages",
+    "subCategory": "Snacks",
+    "description": {
+      "short": "Premium Bhujia 1kg.",
+      "long": "Bhujia 1kg is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 440,
+      "sellingPrice": 401,
+      "wholesalePrice": 379,
+      "distributorPrice": 357,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 840,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 355
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_017/1.webp",
+      "/images/products/prod_017/2.webp",
+      "/images/products/prod_017/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_017/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_018",
+    "sku": "BIN-018",
+    "name": "Mad Angles",
+    "slug": "mad-angles",
+    "brand": "Bingo",
+    "category": "Food & Beverages",
+    "subCategory": "Snacks",
+    "description": {
+      "short": "Premium Mad Angles.",
+      "long": "Mad Angles is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 460,
+      "sellingPrice": 419,
+      "wholesalePrice": 396,
+      "distributorPrice": 373,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 860,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 370
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_018/1.webp",
+      "/images/products/prod_018/2.webp",
+      "/images/products/prod_018/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_018/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_019",
+    "sku": "LAY-019",
+    "name": "Classic Salted Chips",
+    "slug": "classic-salted-chips",
+    "brand": "Lay's",
+    "category": "Food & Beverages",
+    "subCategory": "Snacks",
+    "description": {
+      "short": "Premium Classic Salted Chips.",
+      "long": "Classic Salted Chips is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 480,
+      "sellingPrice": 437,
+      "wholesalePrice": 413,
+      "distributorPrice": 389,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 880,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 385
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_019/1.webp",
+      "/images/products/prod_019/2.webp",
+      "/images/products/prod_019/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_019/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_020",
+    "sku": "LIP-020",
+    "name": "Green Tea Bags 100",
+    "slug": "green-tea-bags-100",
+    "brand": "Lipton",
+    "category": "Food & Beverages",
+    "subCategory": "Tea",
+    "description": {
+      "short": "Premium Green Tea Bags 100.",
+      "long": "Green Tea Bags 100 is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 500,
+      "sellingPrice": 455,
+      "wholesalePrice": 430,
+      "distributorPrice": 405,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 900,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": {
+      "average": 4.5,
+      "reviews": 400
+    },
+    "shipping": {
+      "delivery": "2-5 Days",
+      "freeShipping": true
+    },
+    "images": [
+      "/images/products/prod_020/1.webp",
+      "/images/products/prod_020/2.webp",
+      "/images/products/prod_020/3.webp"
+    ],
+    "thumbnail": "/images/products/prod_020/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_021",
+    "sku": "NES-001",
+    "name": "Nescafé Classic Coffee 200g",
+    "slug": "nescafe-classic-coffee-200g",
+    "brand": "Nestlé",
+    "category": "Food & Beverages",
+    "subCategory": "Coffee",
+    "description": {
+      "short": "Premium Nescafé Classic Coffee 200g.",
+      "long": "Nescafé Classic Coffee 200g is ideal for wholesale, retail stores, supermarkets and distributors."
+    },
+    "pricing": {
+      "mrp": 120,
+      "sellingPrice": 113,
+      "wholesalePrice": 107,
+      "distributorPrice": 101,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 520,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 115 },
+    "shipping": { "delivery": "2-5 Days", "freeShipping": true },
+    "images": [
+      "/images/products/prod_001/1.webp",
+      "/images/products/prod_001/2.webp"
+    ],
+    "thumbnail": "/images/products/prod_001/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_022",
+    "sku": "LIP-002",
+    "name": "Lipton Green Tea Honey Lemon 100 Bags",
+    "slug": "lipton-green-tea-honey-lemon-100-bags",
+    "brand": "Unilever",
+    "category": "Food & Beverages",
+    "subCategory": "Tea",
+    "description": {
+      "short": "Refreshing Lipton Green Tea Honey Lemon.",
+      "long": "Pure green tea blended with sweet honey and bright citrus notes, packed for loose wholesale trade."
+    },
+    "pricing": {
+      "mrp": 450,
+      "sellingPrice": 410,
+      "wholesalePrice": 390,
+      "distributorPrice": 365,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 310,
+      "minimumOrderQuantity": 6,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.4, "reviews": 98 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_002/1.webp"],
+    "thumbnail": "/images/products/prod_002/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_023",
+    "sku": "AAS-003",
+    "name": "Aashirvaad Shudh Chakki Atta 10kg",
+    "slug": "aashirvaad-shudh-chakki-atta-10kg",
+    "brand": "ITC",
+    "category": "Food & Beverages",
+    "subCategory": "Flours",
+    "description": {
+      "short": "100% pure whole wheat flour.",
+      "long": "High-quality premium whole wheat flour harvested from fine Indian fields, optimal for grocery retail lines."
+    },
+    "pricing": {
+      "mrp": 490,
+      "sellingPrice": 460,
+      "wholesalePrice": 435,
+      "distributorPrice": 410,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 1500,
+      "minimumOrderQuantity": 20,
+      "cartonQuantity": 4,
+      "warehouse": "Bhiwandi"
+    },
+    "rating": { "average": 4.8, "reviews": 450 },
+    "shipping": { "delivery": "3-5 Days", "freeShipping": false },
+    "images": ["/images/products/prod_003/1.webp"],
+    "thumbnail": "/images/products/prod_003/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_024",
+    "sku": "FOR-004",
+    "name": "Fortune Premium Kachi Ghani Mustard Oil 1L",
+    "slug": "fortune-premium-kachi-ghani-mustard-oil-1l",
+    "brand": "Adani Wilmar",
+    "category": "Food & Beverages",
+    "subCategory": "Edible Oils",
+    "description": {
+      "short": "Pure cold-pressed mustard oil.",
+      "long": "Strong aroma and pungent flavor cold-pressed mustard oil, highly demanded across commercial kitchens."
+    },
+    "pricing": {
+      "mrp": 175,
+      "sellingPrice": 162,
+      "wholesalePrice": 152,
+      "distributorPrice": 145,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 850,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 230 },
+    "shipping": { "delivery": "2-5 Days", "freeShipping": true },
+    "images": ["/images/products/prod_004/1.webp"],
+    "thumbnail": "/images/products/prod_004/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_025",
+    "sku": "DAW-005",
+    "name": "Daawat Rozana Super Basmati Rice 5kg",
+    "slug": "daawat-rozana-super-basmati-rice-5kg",
+    "brand": "LT Foods",
+    "category": "Food & Beverages",
+    "subCategory": "Rice",
+    "description": {
+      "short": "Long grain aromatic basmati rice.",
+      "long": "Perfectly aged rich grain structural basmati rice designed for everyday dynamic family meals."
+    },
+    "pricing": {
+      "mrp": 425,
+      "sellingPrice": 385,
+      "wholesalePrice": 360,
+      "distributorPrice": 340,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 900,
+      "minimumOrderQuantity": 10,
+      "cartonQuantity": 6,
+      "warehouse": "Bhiwandi"
+    },
+    "rating": { "average": 4.3, "reviews": 180 },
+    "shipping": { "delivery": "3-6 Days", "freeShipping": true },
+    "images": ["/images/products/prod_005/1.webp"],
+    "thumbnail": "/images/products/prod_005/thumb.webp",
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_026",
+    "sku": "DOV-006",
+    "name": "Dove Cream Beauty Bathing Bar 125g",
+    "slug": "dove-cream-beauty-bathing-bar-125g",
+    "brand": "Unilever",
+    "category": "Personal Care",
+    "subCategory": "Soaps",
+    "description": {
+      "short": "Moisturizing formula Dove beauty bar.",
+      "long": "Contains 1/4 moisturizing cream to gently cleanse skin while locking in protective hydration."
+    },
+    "pricing": {
+      "mrp": 88,
+      "sellingPrice": 82,
+      "wholesalePrice": 76,
+      "distributorPrice": 71,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 2000,
+      "minimumOrderQuantity": 48,
+      "cartonQuantity": 96,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.7, "reviews": 512 },
+    "shipping": { "delivery": "1-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_006/1.webp"],
+    "thumbnail": "/images/products/prod_006/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_027",
+    "sku": "HNS-007",
+    "name": "Head & Shoulders Anti-Dandruff Shampoo 650ml",
+    "slug": "head-shoulders-anti-dandruff-shampoo-650ml",
+    "brand": "P&G",
+    "category": "Personal Care",
+    "subCategory": "Hair Care",
+    "description": {
+      "short": "Smooth and silky anti-dandruff shampoo.",
+      "long": "Formulated to target flaky dandruff build-ups while leaving regular hair deeply conditioned and soft."
+    },
+    "pricing": {
+      "mrp": 550,
+      "sellingPrice": 495,
+      "wholesalePrice": 465,
+      "distributorPrice": 440,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 450,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 320 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_007/1.webp"],
+    "thumbnail": "/images/products/prod_007/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_028",
+    "sku": "COL-008",
+    "name": "Colgate Strong Teeth Dental Paste 500g",
+    "slug": "colgate-strong-teeth-dental-paste-500g",
+    "brand": "Colgate-Palmolive",
+    "category": "Personal Care",
+    "subCategory": "Oral Care",
+    "description": {
+      "short": "Calcium boost protective toothpaste.",
+      "long": "Provides advanced cavity protection and enamel reinforcement for overall household dental hygiene."
+    },
+    "pricing": {
+      "mrp": 230,
+      "sellingPrice": 210,
+      "wholesalePrice": 195,
+      "distributorPrice": 182,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 1100,
+      "minimumOrderQuantity": 24,
+      "cartonQuantity": 48,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 410 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_008/1.webp"],
+    "thumbnail": "/images/products/prod_008/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_029",
+    "sku": "NIV-009",
+    "name": "Nivea Nourishing Body Milk Lotion 400ml",
+    "slug": "nivea-nourishing-body-milk-lotion-400ml",
+    "brand": "Beiersdorf",
+    "category": "Personal Care",
+    "subCategory": "Skin Care",
+    "description": {
+      "short": "Deep moisture serum body lotion.",
+      "long": "Provides intensive care and 48-hour moisture control for distinctively dry skin textures."
+    },
+    "pricing": {
+      "mrp": 399,
+      "sellingPrice": 350,
+      "wholesalePrice": 325,
+      "distributorPrice": 305,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 600,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 36,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.4, "reviews": 195 },
+    "shipping": { "delivery": "2-5 Days", "freeShipping": true },
+    "images": ["/images/products/prod_009/1.webp"],
+    "thumbnail": "/images/products/prod_009/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_030",
+    "sku": "GIL-010",
+    "name": "Gillette Mach3 Razor with 2 Cartridges",
+    "slug": "gillette-mach3-razor-with-2-cartridges",
+    "brand": "P&G",
+    "category": "Personal Care",
+    "subCategory": "Men's Grooming",
+    "description": {
+      "short": "3-blade manual shaving system razor.",
+      "long": "Engineered with stronger-than-steel blades for classic precision skin contact and less shaving burn irritation."
+    },
+    "pricing": {
+      "mrp": 250,
+      "sellingPrice": 235,
+      "wholesalePrice": 218,
+      "distributorPrice": 204,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 400,
+      "minimumOrderQuantity": 10,
+      "cartonQuantity": 50,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 160 },
+    "shipping": { "delivery": "1-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_010/1.webp"],
+    "thumbnail": "/images/products/prod_010/thumb.webp",
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_031",
+    "sku": "SUR-011",
+    "name": "Surf Excel Easy Wash Detergent 5kg",
+    "slug": "surf-excel-easy-wash-detergent-5kg",
+    "brand": "Unilever",
+    "category": "Household Supplies",
+    "subCategory": "Laundry",
+    "description": {
+      "short": "Premium fast-dissolving laundry powder.",
+      "long": "Engineered to remove complex muddy or greasy stains inside laundry wash drums with minimal scrub actions."
+    },
+    "pricing": {
+      "mrp": 670,
+      "sellingPrice": 615,
+      "wholesalePrice": 580,
+      "distributorPrice": 550,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 1200,
+      "minimumOrderQuantity": 5,
+      "cartonQuantity": 4,
+      "warehouse": "Bhiwandi"
+    },
+    "rating": { "average": 4.7, "reviews": 380 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": false },
+    "images": ["/images/products/prod_011/1.webp"],
+    "thumbnail": "/images/products/prod_011/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_032",
+    "sku": "VIM-012",
+    "name": "Vim Dishwash Liquid Gel Lemon 2L",
+    "slug": "vim-dishwash-liquid-gel-lemon-2l",
+    "brand": "Unilever",
+    "category": "Household Supplies",
+    "subCategory": "Dishwashing",
+    "description": {
+      "short": "Degreasing lemon structural liquid gel.",
+      "long": "High concentration dishwashing formula leaving no white residues on utensils and kitchen vessels."
+    },
+    "pricing": {
+      "mrp": 415,
+      "sellingPrice": 380,
+      "wholesalePrice": 355,
+      "distributorPrice": 332,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 700,
+      "minimumOrderQuantity": 6,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 290 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_012/1.webp"],
+    "thumbnail": "/images/products/prod_012/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_033",
+    "sku": "HAR-013",
+    "name": "Harpic Disinfectant Toilet Cleaner 1L",
+    "slug": "harpic-disinfectant-toilet-cleaner-1l",
+    "brand": "Reckitt",
+    "category": "Household Supplies",
+    "subCategory": "Cleaners",
+    "description": {
+      "short": "Thick liquid bathroom sanitizing cleaner.",
+      "long": "Kills microscopic pathogens while stripping tough yellow limescale stains inside toilet bowls."
+    },
+    "pricing": {
+      "mrp": 195,
+      "sellingPrice": 180,
+      "wholesalePrice": 168,
+      "distributorPrice": 158,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 1400,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 640 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_013/1.webp"],
+    "thumbnail": "/images/products/prod_013/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_034",
+    "sku": "LYS-014",
+    "name": "Lysol Citrus Floor Cleaner Fluid 2L",
+    "slug": "lysol-citrus-floor-cleaner-fluid-2l",
+    "brand": "Reckitt",
+    "category": "Household Supplies",
+    "subCategory": "Cleaners",
+    "description": {
+      "short": "Surface disinfecting citrus floor wash.",
+      "long": "Recommended for marble, tile, and stone floor planes, delivering clean citrus fragrances."
+    },
+    "pricing": {
+      "mrp": 375,
+      "sellingPrice": 345,
+      "wholesalePrice": 320,
+      "distributorPrice": 300,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 650,
+      "minimumOrderQuantity": 6,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.4, "reviews": 175 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_014/1.webp"],
+    "thumbnail": "/images/products/prod_014/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_035",
+    "sku": "HIT-015",
+    "name": "Godrej Kala HIT Mosquito Spray 400ml",
+    "slug": "godrej-kala-hit-mosquito-spray-400ml",
+    "brand": "Godrej",
+    "category": "Household Supplies",
+    "subCategory": "Pest Control",
+    "description": {
+      "short": "Instant knock-down mosquito aerosol.",
+      "long": "Designed to safely eliminate hidden mosquitoes and flies carrying dangerous illness pathogens."
+    },
+    "pricing": {
+      "mrp": 220,
+      "sellingPrice": 202,
+      "wholesalePrice": 188,
+      "distributorPrice": 177,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 500,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.3, "reviews": 120 },
+    "shipping": { "delivery": "1-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_015/1.webp"],
+    "thumbnail": "/images/products/prod_015/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_036",
+    "sku": "LAY-016",
+    "name": "Lay's Classic Salted Potato Chips 50g",
+    "slug": "lays-classic-salted-potato-chips-50g",
+    "brand": "PepsiCo",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Chips",
+    "description": {
+      "short": "Crisp salted potato wafer snacks.",
+      "long": "Farm-grown potatoes, thinly sliced and fried, creating high consumer market demand trends."
+    },
+    "pricing": {
+      "mrp": 20,
+      "sellingPrice": 19,
+      "wholesalePrice": 17.5,
+      "distributorPrice": 16.2,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 5000,
+      "minimumOrderQuantity": 60,
+      "cartonQuantity": 120,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 890 },
+    "shipping": { "delivery": "1-2 Days", "freeShipping": false },
+    "images": ["/images/products/prod_016/1.webp"],
+    "thumbnail": "/images/products/prod_016/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_037",
+    "sku": "CAD-017",
+    "name": "Cadbury Dairy Milk Silk Chocolate 150g",
+    "slug": "cadbury-dairy-milk-silk-chocolate-150g",
+    "brand": "Mondelēz",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Chocolates",
+    "description": {
+      "short": "Smooth milk chocolate confectionery bar.",
+      "long": "Premium chocolate bar crafted for smooth melting mouthfeel, highly suited for retail checkouts."
+    },
+    "pricing": {
+      "mrp": 180,
+      "sellingPrice": 168,
+      "wholesalePrice": 156,
+      "distributorPrice": 146,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 1800,
+      "minimumOrderQuantity": 30,
+      "cartonQuantity": 60,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.7, "reviews": 430 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_017/1.webp"],
+    "thumbnail": "/images/products/prod_017/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_038",
+    "sku": "HAL-018",
+    "name": "Haldiram's Nagpur Alu Bhujia 1kg",
+    "slug": "haldirams-nagpur-alu-bhujia-1kg",
+    "brand": "Haldiram's",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Namkeen",
+    "description": {
+      "short": "Spicy potato crisp noodle namkeen.",
+      "long": "Savory potato and chickpea flour noodle snack tossed in signature authentic Indian spice mixes."
+    },
+    "pricing": {
+      "mrp": 260,
+      "sellingPrice": 240,
+      "wholesalePrice": 224,
+      "distributorPrice": 210,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 950,
+      "minimumOrderQuantity": 10,
+      "cartonQuantity": 20,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 210 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_018/1.webp"],
+    "thumbnail": "/images/products/prod_018/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_039",
+    "sku": "ORE-019",
+    "name": "Oreo Chocolate Sandwich Biscuits 120g",
+    "slug": "oreo-chocolate-sandwich-biscuits-120g",
+    "brand": "Mondelēz",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Biscuits",
+    "description": {
+      "short": "Rich cream filled sandwich cookies.",
+      "long": "Classic dark cocoa biscuits paired with smooth vanilla inner icing discs, loved by kids."
+    },
+    "pricing": {
+      "mrp": 40,
+      "sellingPrice": 37,
+      "wholesalePrice": 34,
+      "distributorPrice": 31.5,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 3200,
+      "minimumOrderQuantity": 48,
+      "cartonQuantity": 96,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.4, "reviews": 315 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": false },
+    "images": ["/images/products/prod_019/1.webp"],
+    "thumbnail": "/images/products/prod_019/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_040",
+    "sku": "KLL-020",
+    "name": "Kellogg's Corn Flakes Original 1.2kg",
+    "slug": "kelloggs-corn-flakes-original-1.2kg",
+    "brand": "Kellogg's",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Cereals",
+    "description": {
+      "short": "Crisp toasted cereal corn flakes.",
+      "long": "Iron and vitamin fortified morning breakfast option, packed inside bulk family sizing packs."
+    },
+    "pricing": {
+      "mrp": 410,
+      "sellingPrice": 375,
+      "wholesalePrice": 350,
+      "distributorPrice": 328,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 550,
+      "minimumOrderQuantity": 8,
+      "cartonQuantity": 16,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 165 },
+    "shipping": { "delivery": "2-5 Days", "freeShipping": true },
+    "images": ["/images/products/prod_020/1.webp"],
+    "thumbnail": "/images/products/prod_020/thumb.webp",
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_041",
+    "sku": "PAM-021",
+    "name": "Pampers Active Baby Diapers Large 72s",
+    "slug": "pampers-active-baby-diapers-large-72s",
+    "brand": "P&G",
+    "category": "Baby Care",
+    "subCategory": "Diapers",
+    "description": {
+      "short": "Absorbent soft tape style baby diapers.",
+      "long": "Features custom anti-leak locks and air circulation sheets to preserve critical dry skin comfort."
+    },
+    "pricing": {
+      "mrp": 1299,
+      "sellingPrice": 1140,
+      "wholesalePrice": 1070,
+      "distributorPrice": 1010,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 420,
+      "minimumOrderQuantity": 4,
+      "cartonQuantity": 8,
+      "warehouse": "Bhiwandi"
+    },
+    "rating": { "average": 4.6, "reviews": 290 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_021/1.webp"],
+    "thumbnail": "/images/products/prod_021/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_042",
+    "sku": "JNJ-022",
+    "name": "Johnson's Baby Powder 400g",
+    "slug": "johnsons-baby-powder-400g",
+    "brand": "Johnson & Johnson",
+    "category": "Baby Care",
+    "subCategory": "Baby Toiletries",
+    "description": {
+      "short": "Genteel moisture defense baby powder.",
+      "long": "Protects delicate infant skin folds from painful heat rash and friction chafing distress."
+    },
+    "pricing": {
+      "mrp": 380,
+      "sellingPrice": 350,
+      "wholesalePrice": 326,
+      "distributorPrice": 308,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 800,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 36,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 180 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_022/1.webp"],
+    "thumbnail": "/images/products/prod_022/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_043",
+    "sku": "CER-043",
+    "name": "Nestlé Cerelac Wheat Apple 300g",
+    "slug": "nestle-cerelac-wheat-apple-300g",
+    "brand": "Nestlé",
+    "category": "Baby Care",
+    "subCategory": "Baby Food",
+    "description": {
+      "short": "Fortified multi-nutrient infant cereal food.",
+      "long": "Provides iron, vitamins, and minerals for developing babies aged 6 months and upwards."
+    },
+    "pricing": {
+      "mrp": 285,
+      "sellingPrice": 270,
+      "wholesalePrice": 254,
+      "distributorPrice": 240,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 640,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.7, "reviews": 340 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_023/1.webp"],
+    "thumbnail": "/images/products/prod_023/thumb.webp",
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_044",
+    "sku": "HUG-044",
+    "name": "Huggies Wonder Pants Medium 42s",
+    "slug": "huggies-wonder-pants-medium-42s",
+    "brand": "Kimberly-Clark",
+    "category": "Baby Care",
+    "subCategory": "Diapers",
+    "description": {
+      "short": "Easy pull-on baby pants diapers.",
+      "long": "Elastic waistband diaper pants lined with rapid-absorption bubble sheets for overnight protection."
+    },
+    "pricing": {
+      "mrp": 649,
+      "sellingPrice": 580,
+      "wholesalePrice": 545,
+      "distributorPrice": 515,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 510,
+      "minimumOrderQuantity": 6,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.4, "reviews": 112 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_044/1.webp"],
+    "thumbnail": "/images/products/prod_044/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_045",
+    "sku": "JNW-025",
+    "name": "Johnson's Baby Skincare Wipes 80s",
+    "slug": "johnsons-baby-skincare-wipes-80s",
+    "brand": "Johnson & Johnson",
+    "category": "Baby Care",
+    "subCategory": "Baby Toiletries",
+    "description": {
+      "short": "Alcohol-free soothing baby wet wipes.",
+      "long": "Infused with skin protective lotion textures to keep sensitive diaper spots clean and germ-free."
+    },
+    "pricing": {
+      "mrp": 190,
+      "sellingPrice": 172,
+      "wholesalePrice": 160,
+      "distributorPrice": 150,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 1300,
+      "minimumOrderQuantity": 24,
+      "cartonQuantity": 48,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 220 },
+    "shipping": { "delivery": "1-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_025/1.webp"],
+    "thumbnail": "/images/products/prod_025/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_046",
+    "sku": "AMU-026",
+    "name": "Amul Pasteurised Salted Butter 500g",
+    "slug": "amul-pasteurised-salted-butter-500g",
+    "brand": "Amul",
+    "category": "Dairy & Bakery",
+    "subCategory": "Butter",
+    "description": {
+      "short": "Classic rich yellow table butter spread.",
+      "long": "Famous pure milk fat salted butter slab, absolute must-have item for retail grocery shops."
+    },
+    "pricing": {
+      "mrp": 275,
+      "sellingPrice": 264,
+      "wholesalePrice": 252,
+      "distributorPrice": 242,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 600,
+      "minimumOrderQuantity": 20,
+      "cartonQuantity": 40,
+      "warehouse": "ColdStorage-Mumbai"
+    },
+    "rating": { "average": 4.9, "reviews": 950 },
+    "shipping": { "delivery": "1-2 Days", "freeShipping": false },
+    "images": ["/images/products/prod_026/1.webp"],
+    "thumbnail": "/images/products/prod_026/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_047",
+    "sku": "BRD-047",
+    "name": "Britannia Premium Sandwich Bread 400g",
+    "slug": "britannia-premium-sandwich-bread-400g",
+    "brand": "Britannia",
+    "category": "Dairy & Bakery",
+    "subCategory": "Bread",
+    "description": {
+      "short": "Soft sliced daily white sandwich bread.",
+      "long": "Freshly baked soft white bread loafs with regular recurring daily stock turnover orders."
+    },
+    "pricing": {
+      "mrp": 50,
+      "sellingPrice": 48,
+      "wholesalePrice": 44,
+      "distributorPrice": 41,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 200,
+      "minimumOrderQuantity": 10,
+      "cartonQuantity": 20,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.4, "reviews": 85 },
+    "shipping": { "delivery": "1 Day", "freeShipping": false },
+    "images": ["/images/products/prod_027/1.webp"],
+    "thumbnail": "/images/products/prod_027/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_048",
+    "sku": "AMU-028",
+    "name": "Amul Taaza Toned Milk 1L Tetrapack",
+    "slug": "amul-taaza-toned-milk-1l-tetrapack",
+    "brand": "Amul",
+    "category": "Dairy & Bakery",
+    "subCategory": "Milk",
+    "description": {
+      "short": "UHT treated homogenized toned milk.",
+      "long": "Long shelf life milk inside multi-layer packs, perfect safe transport logistics without refrigeration requirements."
+    },
+    "pricing": {
+      "mrp": 72,
+      "sellingPrice": 69,
+      "wholesalePrice": 65,
+      "distributorPrice": 62,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 2500,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.7, "reviews": 510 },
+    "shipping": { "delivery": "1-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_028/1.webp"],
+    "thumbnail": "/images/products/prod_028/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_049",
+    "sku": "MOT-029",
+    "name": "Mother Dairy Classic Dahi 400g",
+    "slug": "mother-dairy-classic-dahi-400g",
+    "brand": "Mother Dairy",
+    "category": "Dairy & Bakery",
+    "subCategory": "Curd",
+    "description": {
+      "short": "Thick creamy pasteurized set curd tub.",
+      "long": "Perfect texture and hygienic packaging make it an essential daily product for food businesses."
+    },
+    "pricing": {
+      "mrp": 35,
+      "sellingPrice": 33,
+      "wholesalePrice": 30,
+      "distributorPrice": 28.5,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 400,
+      "minimumOrderQuantity": 15,
+      "cartonQuantity": 30,
+      "warehouse": "ColdStorage-Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 140 },
+    "shipping": { "delivery": "1-2 Days", "freeShipping": false },
+    "images": ["/images/products/prod_029/1.webp"],
+    "thumbnail": "/images/products/prod_029/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_050",
+    "sku": "AMU-030",
+    "name": "Amul Malai Paneer Block 200g",
+    "slug": "amul-malai-paneer-block-200g",
+    "brand": "Amul",
+    "category": "Dairy & Bakery",
+    "subCategory": "Paneer",
+    "description": {
+      "short": "Rich hygienic frozen cottage cheese block.",
+      "long": "High protein paneer cubes perfect for hotel cooking lines, restaurant pantries, and retailers."
+    },
+    "pricing": {
+      "mrp": 90,
+      "sellingPrice": 85,
+      "wholesalePrice": 79,
+      "distributorPrice": 74,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 750,
+      "minimumOrderQuantity": 20,
+      "cartonQuantity": 40,
+      "warehouse": "ColdStorage-Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 265 },
+    "shipping": { "delivery": "1-2 Days", "freeShipping": false },
+    "images": ["/images/products/prod_030/1.webp"],
+    "thumbnail": "/images/products/prod_030/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_051",
+    "sku": "KIP-031",
+    "name": "Kissan Fresh Tomato Ketchup 1kg",
+    "slug": "kissan-fresh-tomato-ketchup-1kg",
+    "brand": "Unilever",
+    "category": "Food & Beverages",
+    "subCategory": "Sauces",
+    "description": {
+      "short": "Tangy sweet real tomato table sauce.",
+      "long": "Made with 100% real juicy red tomatoes, packaged in easy pour squeeze counter packs."
+    },
+    "pricing": {
+      "mrp": 150,
+      "sellingPrice": 138,
+      "wholesalePrice": 128,
+      "distributorPrice": 120,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 800,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 190 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_031/1.webp"],
+    "thumbnail": "/images/products/prod_031/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_052",
+    "sku": "SNG-032",
+    "name": "Saffola Gold Pro Healthy Refined Rice Bran Blend 5L",
+    "slug": "saffola-gold-pro-healthy-refined-rice-bran-blend-5l",
+    "brand": "Marico",
+    "category": "Food & Beverages",
+    "subCategory": "Edible Oils",
+    "description": {
+      "short": "Heart healthy multi-seed blended cooking oil.",
+      "long": "High smoke point composition combined with anti-oxidants, ideal for bulk frying structures."
+    },
+    "pricing": {
+      "mrp": 920,
+      "sellingPrice": 845,
+      "wholesalePrice": 795,
+      "distributorPrice": 750,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 420,
+      "minimumOrderQuantity": 4,
+      "cartonQuantity": 4,
+      "warehouse": "Bhiwandi"
+    },
+    "rating": { "average": 4.6, "reviews": 310 },
+    "shipping": { "delivery": "3-5 Days", "freeShipping": true },
+    "images": ["/images/products/prod_032/1.webp"],
+    "thumbnail": "/images/products/prod_032/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_053",
+    "sku": "MAG-033",
+    "name": "Maggi 2-Minute Masala Noodles 12-Pack",
+    "slug": "maggi-2-minute-masala-noodles-12-pack",
+    "brand": "Nestlé",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Noodles",
+    "description": {
+      "short": "Classic favorite instant masala noodles pack.",
+      "long": "The iconic multi-pack option that moves fast in retail chains and convenience stores."
+    },
+    "pricing": {
+      "mrp": 180,
+      "sellingPrice": 170,
+      "wholesalePrice": 158,
+      "distributorPrice": 149,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 2500,
+      "minimumOrderQuantity": 16,
+      "cartonQuantity": 16,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.8, "reviews": 1120 },
+    "shipping": { "delivery": "1-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_033/1.webp"],
+    "thumbnail": "/images/products/prod_033/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_054",
+    "sku": "DET-034",
+    "name": "Dettol Antiseptic Liquid Disinfectant 500ml",
+    "slug": "dettol-antiseptic-liquid-disinfectant-500ml",
+    "brand": "Reckitt",
+    "category": "Personal Care",
+    "subCategory": "First Aid",
+    "description": {
+      "short": "Trusted antimicrobial wound skin cleaning solution.",
+      "long": "Multi-purpose sanitizing medicine fluid standard, critical for general medical or hygiene stock lists."
+    },
+    "pricing": {
+      "mrp": 240,
+      "sellingPrice": 224,
+      "wholesalePrice": 208,
+      "distributorPrice": 194,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 900,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 24,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.7, "reviews": 560 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": true },
+    "images": ["/images/products/prod_034/1.webp"],
+    "thumbnail": "/images/products/prod_034/thumb.webp",
+    "featured": true,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_055",
+    "sku": "PEB-035",
+    "name": "Pears Pure & Gentle Bathing Bar 3x125g",
+    "slug": "pears-pure-gentle-bathing-bar-3x125g",
+    "brand": "Unilever",
+    "category": "Personal Care",
+    "subCategory": "Soaps",
+    "description": {
+      "short": "Pure clear glycerin soap multi-pack bar.",
+      "long": "Hypoallergenic formulation locking moisture barrier fields inside gentle human skin tissue layers."
+    },
+    "pricing": {
+      "mrp": 265,
+      "sellingPrice": 240,
+      "wholesalePrice": 222,
+      "distributorPrice": 208,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 700,
+      "minimumOrderQuantity": 12,
+      "cartonQuantity": 36,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 178 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_035/1.webp"],
+    "thumbnail": "/images/products/prod_035/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_056",
+    "sku": "MDF-036",
+    "name": "Mortein Power Booster Insect Coils 10s",
+    "slug": "mortein-power-booster-insect-coils-10s",
+    "brand": "Reckitt",
+    "category": "Household Supplies",
+    "subCategory": "Pest Control",
+    "description": {
+      "short": "Deep defense mosquito repellent burning smoke coils.",
+      "long": "High active ingredients protect the surrounding airspace layout for up to 8 continuous hours."
+    },
+    "pricing": {
+      "mrp": 45,
+      "sellingPrice": 42,
+      "wholesalePrice": 38,
+      "distributorPrice": 35.5,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 3500,
+      "minimumOrderQuantity": 40,
+      "cartonQuantity": 80,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.3, "reviews": 95 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": false },
+    "images": ["/images/products/prod_036/1.webp"],
+    "thumbnail": "/images/products/prod_036/thumb.webp",
+    "featured": false,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_057",
+    "sku": "BRC-037",
+    "name": "Britannia Good Day Cashew Cookies 200g",
+    "slug": "britannia-good-day-cashew-cookies-200g",
+    "brand": "Britannia",
+    "category": "Snacks & Confectionery",
+    "subCategory": "Biscuits",
+    "description": {
+      "short": "Crunchy sweet nutty butter biscuit snack.",
+      "long": "Richly packed crisp cashew crunch segments, perfect for office tea breaks and hospitality services."
+    },
+    "pricing": {
+      "mrp": 35,
+      "sellingPrice": 32,
+      "wholesalePrice": 29.5,
+      "distributorPrice": 27.2,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 2800,
+      "minimumOrderQuantity": 36,
+      "cartonQuantity": 72,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.6, "reviews": 440 },
+    "shipping": { "delivery": "2-3 Days", "freeShipping": false },
+    "images": ["/images/products/prod_037/1.webp"],
+    "thumbnail": "/images/products/prod_037/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  },
+  {
+    "id": "prod_058",
+    "sku": "BOU-038",
+    "name": "Bournvita Cadbury Chocolate Health Drink 1kg",
+    "slug": "bournvita-cadbury-chocolate-health-drink-1kg",
+    "brand": "Mondelēz",
+    "category": "Food & Beverages",
+    "subCategory": "Health Drinks",
+    "description": {
+      "short": "Nutritional chocolate milk malt mix powder.",
+      "long": "Fortified inner formula supporting baseline muscle health, growth, and immune systems."
+    },
+    "pricing": {
+      "mrp": 430,
+      "sellingPrice": 395,
+      "wholesalePrice": 370,
+      "distributorPrice": 348,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 620,
+      "minimumOrderQuantity": 8,
+      "cartonQuantity": 16,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.5, "reviews": 215 },
+    "shipping": { "delivery": "2-4 Days", "freeShipping": true },
+    "images": ["/images/products/prod_038/1.webp"],
+    "thumbnail": "/images/products/prod_038/thumb.webp",
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": false
+  },
+  {
+    "id": "prod_059",
+    "sku": "CER-039",
+    "name": "CeraVe Hydrating Facial Cleanser 236ml",
+    "slug": "cerave-hydrating-facial-cleanser-236ml",
+    "brand": "L'Oréal",
+    "category": "Personal Care",
+    "subCategory": "Skin Care",
+    "description": {
+      "short": "Ceramide enriched hydrating skin face wash.",
+      "long": "Formulated with hyaluronic acid to restore dry skin barriers, trending highly in modern cosmetics."
+    },
+    "pricing": {
+      "mrp": 1250,
+      "sellingPrice": 1150,
+      "wholesalePrice": 1050,
+      "distributorPrice": 980,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 350,
+      "minimumOrderQuantity": 4,
+      "cartonQuantity": 12,
+      "warehouse": "Mumbai"
+    },
+    "rating": { "average": 4.8, "reviews": 190 },
+    "shipping": { "delivery": "3-5 Days", "freeShipping": true },
+    "images": ["/images/products/prod_039/1.webp"],
+    "thumbnail": "/images/products/prod_039/thumb.webp",
+    "featured": true,
+    "bestSeller": false,
+    "newArrival": true
+  },
+  {
+    "id": "prod_060",
+    "sku": "TID-040",
+    "name": "Tide Plus Double Power Detergent 7kg",
+    "slug": "tide-plus-double-power-detergent-7kg",
+    "brand": "P&G",
+    "category": "Household Supplies",
+    "subCategory": "Laundry",
+    "description": {
+      "short": "High dirt clean power white laundry wash powder.",
+      "long": "Excellent wholesale distribution packaging size, designed for rapid consumer retail sales."
+    },
+    "pricing": {
+      "mrp": 830,
+      "sellingPrice": 760,
+      "wholesalePrice": 715,
+      "distributorPrice": 675,
+      "currency": "INR"
+    },
+    "inventory": {
+      "stock": 900,
+      "minimumOrderQuantity": 4,
+      "cartonQuantity": 2,
+      "warehouse": "Bhiwandi"
+    },
+    "rating": { "average": 4.6, "reviews": 320 },
+    "shipping": { "delivery": "3-5 Days", "freeShipping": false },
+    "images": ["/images/products/prod_040/1.webp"],
+    "thumbnail": "/images/products/prod_040/thumb.webp",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": false
+  }
+]
